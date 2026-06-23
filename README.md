@@ -2,7 +2,7 @@
 
 ### `< Ahmad Badrul Falah />`
 
-**Frontend Developer · UI/UX Enthusiast · Information Systems · UMG**
+**Frontend Developer · UI/UX Enthusiast ·
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=focus%3A+%22frontend+%2B+UI%2FUX%22;status%3A+%22open+to+internship%22;learning%3A+%22React+%2B+Tailwind%22;motto%3A+%22code+with+purpose%2C+design+with+empathy%22)](https://git.io/typing-svg)
 
@@ -10,21 +10,14 @@
 
 ---
 
-## `// 01 — about`
+`— about`
 
-```yaml
-name:       Ahmad Badrul Falah
-role:       Frontend Web Developer
-university: Universitas Muhammadiyah Gresik
-major:      Sistem Informasi
-contact:    badrulf504@gmail.com
-```
-
-> Buat saya, UI yang bagus bukan cuma soal tampilan — tapi soal apakah orang yang pakai ngerasa nyaman dan paham tanpa harus mikir keras. Itu yang selalu jadi patokan waktu nulis kode atau bikin desain.
+> Saya mahasiswa Sistem Informasi di Universitas Muhammadiyah Gresik, saat ini semester 6. Ketertarikan saya di dunia web sudah muncul sejak lama — dan dari situ saya mulai mendalami frontend development dengan fokus pada UI/UX yang bersih dan fungsional.
+Saya percaya tampilan yang baik bukan sekadar estetika, tapi tentang bagaimana pengguna merasakannya. Aktif di organisasi mahasiswa sebagai bagian dari Divisi Kewirausahaan, dan punya semangat belajar yang tinggi untuk terus mengikuti perkembangan teknologi — karena di bidang ini, berhenti belajar artinya tertinggal.
 
 ---
 
-## `// 02 — tech stack`
+`— tech stack`
 
 **Frontend**
 
@@ -50,7 +43,7 @@ contact:    badrulf504@gmail.com
 
 ---
 
-## `// 03 — github stats`
+` — github stats`
 
 <div align="center">
 
@@ -65,7 +58,7 @@ contact:    badrulf504@gmail.com
 
 ---
 
-## `// 04 — connect`
+`— connect`
 
 <div align="center">
 
