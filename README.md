@@ -1,6 +1,4 @@
 <div align="center">
-  
-```
 
 ### `< Ahmad Badrul Falah />`
 
@@ -22,7 +20,8 @@ major:      Sistem Informasi
 contact:    badrulf504@gmail.com
 ```
 
-Saya mahasiswa Sistem Informasi yang percaya bahwa antarmuka yang baik bukan hanya soal estetika — tapi tentang bagaimana pengguna *merasakannya*. Saya membangun UI yang bersih, fungsional, dan punya karakter.
+> Buat saya, UI yang bagus bukan cuma soal tampilan — tapi soal apakah orang yang pakai ngerasa nyaman dan paham tanpa harus mikir keras. Itu yang selalu jadi patokan waktu nulis kode atau bikin desain.
+
 ---
 
 ## `// 02 — tech stack`
@@ -58,6 +57,8 @@ Saya mahasiswa Sistem Informasi yang percaya bahwa antarmuka yang baik bukan han
 <img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=7C3AED&text_color=C9D1D9&ring_color=7C3AED" />
 <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C9D1D9" />
 
+<br/>
+
 <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED&sideLabels=C9D1D9" />
 
 </div>
@@ -73,11 +74,7 @@ Saya mahasiswa Sistem Informasi yang percaya bahwa antarmuka yang baik bukan han
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:badrulf504@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
 
-</div>
-
----
-
-<div align="center">
+<br/>
 
 *"Code with purpose, design with empathy."*
 
