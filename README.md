@@ -1,12 +1,6 @@
 <div align="center">
-
-### `< Ahmad Badrul Falah />`
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=focus%3A+%22frontend+%2B+UI%2FUX%22;status%3A+%22open+to+internship%22;learning%3A+%22React+%2B+Tailwind%22;motto%3A+%22code+with+purpose%2C+design+with+empathy%22)](https://git.io/typing-svg)
-
 </div>
-
 ---
-
 `— about`
 
 > Saya mahasiswa Sistem Informasi di Universitas Muhammadiyah Gresik, saat ini semester 6. Ketertarikan saya di dunia web sudah muncul sejak lama — dan dari situ saya mulai mendalami frontend development dengan fokus pada UI/UX yang bersih dan fungsional.
