@@ -1,6 +1,8 @@
 <div align="center">
 </div>
+
 ---
+
 `— about`
 
 > Saya mahasiswa Sistem Informasi di Universitas Muhammadiyah Gresik, saat ini semester 6. Ketertarikan saya di dunia web sudah muncul sejak lama — dan dari situ saya mulai mendalami frontend development dengan fokus pada UI/UX yang bersih dan fungsional.
