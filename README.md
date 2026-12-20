@@ -1,7 +1,4 @@
 <div align="center">
-
-# Falah
-
 **Frontend Developer · UI/UX Enthusiast**
 
 Sistem Informasi
