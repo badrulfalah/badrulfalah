@@ -4,7 +4,7 @@
 
 **Frontend Developer · UI/UX Enthusiast**
 
-Sistem Informasi — Universitas Muhammadiyah Gresik
+Sistem Informasi
 
 <br/>
 
@@ -21,9 +21,9 @@ Sistem Informasi — Universitas Muhammadiyah Gresik
 
 ### `— about`
 
-Mahasiswa Sistem Informasi di Universitas Muhammadiyah Gresik, saat ini semester 6. Ketertarikan saya pada dunia web sudah muncul sejak lama, dan dari situ saya mendalami *frontend development* dengan fokus pada UI/UX yang bersih dan fungsional.
+Ketertarikan saya pada dunia teknologi informasi bermula sejak masa SMA, khususnya pada pengembangan website. Rasa ingin tahu tersebut mendorong saya untuk terus mendalami bidang ini hingga kini berfokus pada *frontend development*, dengan penekanan pada antarmuka yang bersih, fungsional, dan mudah digunakan.
 
-Saya percaya tampilan yang baik bukan sekadar estetika, melainkan tentang bagaimana pengguna merasakannya. Saya aktif di organisasi mahasiswa sebagai bagian dari Divisi Kewirausahaan, dan terus belajar mengikuti perkembangan teknologi, karena di bidang ini berhenti belajar berarti tertinggal.
+Saya meyakini bahwa desain yang baik tidak hanya diukur dari keindahan visual, tetapi juga dari kenyamanan yang dirasakan penggunanya. Saya berkomitmen untuk terus belajar dan mengikuti perkembangan teknologi agar dapat menghasilkan karya yang semakin baik.
 
 <br/>
 
